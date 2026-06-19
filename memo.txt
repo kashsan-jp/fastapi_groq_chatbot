@@ -2,3 +2,5 @@ pip install groq
 
 https://groq.com/
 
+(インストール済みのライブラリを調べる)
+pip freeze
