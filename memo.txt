@@ -4,3 +4,9 @@ https://groq.com/
 
 (インストール済みのライブラリを調べる)
 pip freeze
+
+url
+https://fastapi-groq-chatbot.vercel.app/chat
+
+
+ model="llama-3.3-70b-versatile",

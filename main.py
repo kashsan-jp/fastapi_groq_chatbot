@@ -32,7 +32,7 @@ def get_bot_response(user_message):
             "content": message,
         }
     ],
-    model="llama-3.3-70b-versatile",
+    model="openai/gpt-oss-20b",
     stream=False,
 )
 
